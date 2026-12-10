@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "install-deps",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["install", "pdf-parse"],
+      "port": 3002
+    },
+    {
+      "name": "extract-pdf",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["read_pdf.js"],
+      "port": 3001
+    },
+    {
+      "name": "landing-page",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["http-server", ".", "-p", "3000", "-c-1"],
+      "port": 3000
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Currículum Digital - Brandon Steven Guerrero Pacheco">
+    <title>Brandon Steven Guerrero Pacheco | Digital Curriculum</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="scanlines"></div>
+
+    <header class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="assets/banner.jpg" alt="Cyberpunk Banner" class="banner-img">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="glitch-wrapper">
+                <h1 class="glitch" data-text="BRANDON STEVEN GUERRERO PACHECO">BRANDON STEVEN GUERRERO PACHECO</h1>
+            </div>
+            <p class="subtitle">Junior Developer // Web · UX/UI · Data Analytics · Mobile // Cyberpunk Edition</p>
+            <div class="hero-tags">
+                <span class="tag">Junior Developer</span>
+                <span class="tag">Web & UX/UI</span>
+                <span class="tag">Data Analytics & Mobile</span>
+            </div>
+            <a href="#about" class="scroll-indicator">
+                <span class="arrow">▼</span>
+                <span class="scroll-text">EXPLORE</span>
+            </a>
+        </div>
+
+        <div class="profile-card" id="profileCard">
+            <div class="card-glow"></div>
+            <img src="assets/photo.jpg" alt="Brandon Steven Guerrero Pacheco" class="profile-img">
+            <div class="profile-info">
+                <h2>Brandon Steven Guerrero Pacheco</h2>
+                <p class="role">Junior Developer · Web · UX/UI · Data Analytics · Mobile</p>
+                <div class="contact-grid">
+                    <a href="mailto:brandon2001huesos@gmail.com" class="contact-item">
+                        <span class="contact-icon">◈</span>
+                        <span>brandon2001huesos@gmail.com</span>
+                    </a>
+                    <a href="tel:+593987661346" class="contact-item">
+                        <span class="contact-icon">◈</span>
+                        <span>+593 987 661 346</span>
+                    </a>
+                    <a href="https://github.com/CALACA222" target="_blank" class="contact-item">
+                        <span class="contact-icon">◈</span>
+                        <span>github.com/CALACA222</span>
+                    </a>
+                    <span class="contact-item">
+                        <span class="contact-icon">◈</span>
+                        <span>Quito, Ecuador</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="title-accent">01.</span> ABOUT // SOBRE MÍ</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>Estudiante autodidacta del área tecnológica, con conocimientos básicos en desarrollo web, diseño UX/UI, programación, análisis de datos y desarrollo móvil. Manejo HTML, CSS, JavaScript y Python, además de Canva, Excel, Power BI y Android Studio. He desarrollado un proyecto personal de Landing Page de presentación utilizando HTML y CSS, y gestiono mis proyectos mediante GitHub. Actualmente continúo fortaleciendo mis habilidades y explorando herramientas de inteligencia artificial. Busco una oportunidad Junior o Trainee para aplicar mis conocimientos, adquirir experiencia práctica y crecer profesionalmente.</p>
+                        <div class="highlights">
+                            <div class="highlight">
+                                <span class="highlight-number">HTML / CSS</span>
+                                <span class="highlight-label">Desarrollo Web</span>
+                            </div>
+                            <div class="highlight">
+                                <span class="highlight-number">JavaScript / Python</span>
+                                <span class="highlight-label">Programación</span>
+                            </div>
+                            <div class="highlight">
+                                <span class="highlight-number">GitHub</span>
+                                <span class="highlight-label">Gestión de Proyectos</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills-visual">
+                        <h3>TECH STACK // PILA TECNOLÓGICA</h3>
+                        <div class="skills-cloud" id="skillsCloud"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title"><span class="title-accent">02.</span> EXPERIENCE // EXPERIENCIA</h2>
+                <div class="timeline" id="timeline"></div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="title-accent">03.</span> SELECTED PROJECTS // PROYECTOS DESTACADOS</h2>
+                <div class="projects-grid" id="projectsGrid"></div>
+            </div>
+        </section>
+
+        <section id="education" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title"><span class="title-accent">04.</span> EDUCATION & CERTIFICATIONS // EDUCACIÓN</h2>
+                <div class="education-grid" id="educationGrid"></div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="title-accent">05.</span> CONNECT // CONTACTO</h2>
+                <div class="contact-section">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">NAME // NOMBRE</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="form-border"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">EMAIL // CORREO</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="form-border"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">SUBJECT // ASUNTO</label>
+                            <input type="text" id="subject" name="subject">
+                            <span class="form-border"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">MESSAGE // MENSAJE</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="form-border"></span>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <span>TRANSMIT // ENVIAR</span>
+                            <div class="btn-glow"></div>
+                        </button>
+                    </form>
+                    <div class="contact-links">
+                        <a href="mailto:brandon2001huesos@gmail.com" class="contact-link">
+                            <span class="link-icon">▸</span>
+                            <span>EMAIL</span>
+                        </a>
+                        <a href="https://github.com/CALACA222" target="_blank" class="contact-link">
+                            <span class="link-icon">▸</span>
+                            <span>GITHUB</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/brandon-guerrero-30b616455/" target="_blank" class="contact-link">
+                            <span class="link-icon">▸</span>
+                            <span>LINKEDIN</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="copyright">© 2026 BRANDON STEVEN GUERRERO PACHECO // BUILT WITH ◈</p>
+                <div class="footer-links">
+                    <a href="#hero">TOP</a>
+                    <a href="#about">ABOUT</a>
+                    <a href="#experience">EXPERIENCE</a>
+                    <a href="#projects">PROJECTS</a>
+                    <a href="#contact">CONTACT</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
